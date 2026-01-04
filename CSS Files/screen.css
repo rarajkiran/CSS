@@ -1,3 +1,19 @@
 h1 {
     color: orange;
 }
+
+p {
+    color: green;
+}
+
+footer {
+    color: blue;
+}
+
+.highlight {
+    background-color: yellow;
+}
+
+footer .highlight{
+    background-color: lightgray;
+}
